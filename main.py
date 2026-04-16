@@ -20,11 +20,18 @@ class Circle ():
     def draw(self):
         self.Draw_Circle = pygame.draw.circle(self.circle_surface, self.circle_color, self.circle_pos, self.circle_radius, self.circle_width)
 
-bcircle=Circle(blue,(300,300),25,0)
-rcircle=Circle(red,(300,300),25,0)
+bcircle=Circle(blue,(250,300),25,0)
+rcircle=Circle(red,(350,300),25,0)
 
 bcircle.draw()
 rcircle.draw()
 
 pygame.display.update()
 
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+
+pygame.quit()
